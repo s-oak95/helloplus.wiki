@@ -1,7 +1,7 @@
 Accueil
-* nom du projet : helloplus
-* description : Projet helloplus (maven, apache-cli, apache-csv)
-* auteur : Salmé
+    * nom du projet : helloplus
+    * description : Projet helloplus (maven, apache-cli, apache-csv)
+    * auteur : Salmé
 
 Install
 * à partir de bindist
