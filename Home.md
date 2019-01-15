@@ -1,25 +1,23 @@
-Projet HelloPlus
-
-- Accueil
+Accueil
 * nom du projet : helloplus
 * description : Projet helloplus (maven, apache-cli, apache-csv)
 * auteur : Salmé
 
-- Install
+Install
 * à partir de bindist
 * à partir de srcdist
 
-- Test 
+Test 
 * test suite
 
-- Manuel d'utilisation (avec descriptif)
+Manuel d'utilisation (avec descriptif)
 * Conseils : copies d'écran et commandes
 
-- Manuel technique
+Manuel technique
 * UML
 * BDD
 * Algo
 
-- Licences
+Licences
 
-- Dépendances
+Dépendances
