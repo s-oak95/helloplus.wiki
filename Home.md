@@ -7,19 +7,26 @@ Accueil
     auteur : Salmé
 
 Install
-* à partir de bindist
-* à partir de srcdist
+
+    à partir de bindist
+
+    à partir de srcdist
 
 Test 
-* test suite
+
+    test suite
 
 Manuel d'utilisation (avec descriptif)
-* Conseils : copies d'écran et commandes
+
+    Conseils : copies d'écran et commandes
 
 Manuel technique
-* UML
-* BDD
-* Algo
+
+    UML
+
+    BDD
+
+    Algo
 
 Licences
 
